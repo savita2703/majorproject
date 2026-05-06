@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Google",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg",
+    "roles": ["Software Engineer", "Product Manager", "Data Scientist"],
+    "salary": "25 - 40 LPA",
+    "description": "Google is a global tech leader specializing in internet-related services and products. Work with cutting-edge AI, cloud computing, and software technologies.",
+    "location": "Bangalore / Hyderabad",
+    "eligibility": "B.Tech (CSE, IT) - 70% and above",
+    "lastDate": "20 Oct 2025"
+  },
+  {
+    "name": "Microsoft",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg",
+    "roles": ["Cloud Engineer", "AI Specialist", "Software Developer"],
+    "salary": "20 - 35 LPA",
+    "description": "Microsoft empowers every person and organization to achieve more through software, hardware, and cloud solutions.",
+    "location": "Hyderabad / Noida",
+    "eligibility": "B.Tech (CSE, IT, ECE) - 65% and above",
+    "lastDate": "22 Oct 2025"
+  },
+  {
+    "name": "TCS",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtqJSVai6WP7wva8qwM_hENzIJEbyqys9A0Q&s",
+    "roles": ["IT Consultant", "Software Developer", "Business Analyst"],
+    "salary": "5 - 12 LPA",
+    "description": "Tata Consultancy Services is a leading IT services and consulting company with global presence and innovation at scale.",
+    "location": "Pan India",
+    "eligibility": "B.Tech / MCA - 60% and above",
+    "lastDate": "25 Oct 2025"
+  },
+  {
+    "name": "Infosys",
+    "logo": "https://static.vecteezy.com/system/resources/previews/020/336/451/non_2x/infosys-logo-infosys-icon-free-free-vector.jpg",
+    "roles": ["System Engineer", "Software Developer", "Data Analyst"],
+    "salary": "6 - 15 LPA",
+    "description": "Infosys provides digital services and consulting, helping businesses to navigate digital transformation.",
+    "location": "Pune / Chennai",
+    "eligibility": "B.Tech / BCA - 65% and above",
+    "lastDate": "27 Oct 2025"
+  },
+  {
+    "name": "Amazon",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
+    "roles": ["Software Engineer", "Operations Manager", "Data Engineer"],
+    "salary": "20 - 45 LPA",
+    "description": "Amazon is a global e-commerce and cloud computing giant, offering opportunities in software, operations, and data science.",
+    "location": "Bangalore / Chennai",
+    "eligibility": "B.Tech (CSE, IT, ECE) - 70% and above",
+    "lastDate": "28 Oct 2025"
+  }
+]

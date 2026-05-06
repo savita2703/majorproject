@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "studentName": "Student User",
+    "studentEmail": "student@gmail.com",
+    "course": "B.Tech CSE",
+    "company": "Google",
+    "role": "Software Engineer",
+    "status": "Selected"
+  },
+  {
+    "id": 2,
+    "studentName": "Student User",
+    "studentEmail": "student@gmail.com",
+    "course": "B.Tech CSE",
+    "company": "Microsoft",
+    "role": "AI Specialist",
+    "status": "Selected"
+  },
+  {
+    "id": 3,
+    "studentName": "Student User",
+    "studentEmail": "student@gmail.com",
+    "course": "B.Tech CSE",
+    "company": "TCS",
+    "role": "IT Consultant",
+    "status": "Rejected"
+  },
+  {
+    "id": 4,
+    "studentName": "Student User",
+    "studentEmail": "student@gmail.com",
+    "course": "",
+    "company": "Amazon",
+    "role": "Software Engineer",
+    "status": "Pending"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "company": "Amazon",
+    "date": "2026-05-10",
+    "roles": "Software Engineer"
+  },
+  {
+    "id": 2,
+    "company": "Wipro",
+    "date": "2026-05-15",
+    "roles": "Software Developer, QA Engineer"
+  },
+  {
+    "id": 3,
+    "company": "Cognizant",
+    "date": "2026-05-20",
+    "roles": "Full Stack Developer"
+  },
+  {
+    "id": 4,
+    "company": "HCL",
+    "date": "2026-06-01",
+    "roles": "System Engineer, DevOps"
+  }
+]
